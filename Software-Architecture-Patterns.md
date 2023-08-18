@@ -12,7 +12,7 @@ direction TB
     subgraph l3 [Persistance]
         p4[Component]~~~p5[Component]~~~p6[Component]
     end
-    subgraph l4 [Data]
+    subgraph l4 [Database]
         d1[Component]~~~d2[Component]~~~d3[Component]
     end
 l1~~~l2~~~l3~~~l4
