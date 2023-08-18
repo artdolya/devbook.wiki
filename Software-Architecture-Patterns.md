@@ -1,5 +1,10 @@
-# Layered
+# Layered/N-tier architecture style
+Layers are a way to separate responsibilities and manage dependencies. Each layer has a specific responsibility. A higher layer can use services in a lower layer, but not the other way around.
+
+## Layered
 A Layered architecture divides an application into logical layers
+* In a closed layer architecture, a layer can only call the next layer immediately down.
+* In an open layer architecture, a layer can call any of the layers below it.
 ```mermaid
 flowchart TB
 direction TB
@@ -41,7 +46,8 @@ style d0 fill:#FFFFFF00, stroke:#FFFFFF00;
 style s0 fill:#FFFFFF00, stroke:#FFFFFF00;
 
 ```
-# N-Tier
+## N-Tier
+An N-Tier architecture divides an application into physical layers
 
 # Client-Server
 
