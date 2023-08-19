@@ -48,6 +48,10 @@ style s0 fill:#FFFFFF00, stroke:#FFFFFF00;
 ```
 ## N-Tier
 An N-Tier architecture divides an application into physical layers
+```mermaid
+flowchart LR
+   ib[Internet] --> lb[Load Balancer] --> vm[Virtual Machine] --> svr[HTTP Server] --> apif[Application] --> eb[Event Bus] --> cr[Crawler] --> db[Database]
+```
 
 # Client-Server
 
