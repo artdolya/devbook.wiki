@@ -111,7 +111,25 @@ flowchart LR
 
 # Monolitic
 
-# SOA
+# Service-Oriented Architecture
+<table>
+<thead>
+<tr>
+  <th>PROS</th>
+  <th>CONS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
 
 # Microsevices
 
