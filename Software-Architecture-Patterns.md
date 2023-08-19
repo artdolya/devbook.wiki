@@ -102,6 +102,10 @@ flowchart LR
   <td>Easy to scale out</td>
   <td>Hard to debug</td>
 </tr>
+<tr>
+  <td></td>
+  <td>Price</td>
+</tr>
 </tbody>
 </table>
 
