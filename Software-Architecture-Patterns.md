@@ -44,8 +44,35 @@ style b0 fill:#FFFFFF00, stroke:#FFFFFF00;
 style p10 fill:#FFFFFF00, stroke:#FFFFFF00;
 style d0 fill:#FFFFFF00, stroke:#FFFFFF00;
 style s0 fill:#FFFFFF00, stroke:#FFFFFF00;
-
 ```
+<table>
+<thead>
+<tr>
+  <th>PROS</th>
+  <th>CONS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>High abstraction</td>
+  <td>Deep call chains</td>
+</tr>
+<tr>
+  <td>High isolation</td>
+  <td>Can hide complexity</td>
+</tr>
+<tr>
+  <td>Structured communication</td>
+  <td>May harm performance</td>
+</tr>
+<tr>
+  <td>Easy to scale out</td>
+  <td>Lowest layers must cover all use cases</td>
+</tr>
+</tbody>
+</table>
+
+
 ## N-Tier
 An N-Tier architecture divides an application into physical layers
 ```mermaid
@@ -53,20 +80,68 @@ flowchart LR
    ib[Internet] --> lb[Load Balancer] --> vm[Virtual Machine] --> svr[HTTP Server] --> apif[Application] --> eb[Event Bus] --> cr[Crawler] --> db[Database]
 ```
 
-# Client-Server
-
-# Broker
-
-# Master-slave
-
 # Monolitic
 
 # SOA
 
 # Microsevices
 
+# Client-Server
+The client–server model is a distributed system that partitions tasks between clients requests and server. 
+```mermaid
+flowchart LR
+   a[Mobile] & b[PC] & c[Cloud] --> i((Transport)) --> s{{Server}}
+```
+<table>
+<thead>
+<tr>
+  <th>PROS</th>
+  <th>CONS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Secured</td>
+  <td>Requires Network</td>
+</tr>
+<tr>
+  <td>Simple Communication</td>
+  <td>Difficult to scale out</td>
+</tr>
+<tr>
+  <td>Centralized Control</td>
+  <td>Single Point of failure</td>
+</tr>
+<tr>
+  <td>Easy to manage</td>
+  <td>Hard to debug</td>
+</tr>
+</tbody>
+</table>
+# Broker
+
+# Master-slave
+
+
 # MVC
 
 # MVVM
-
+<table>
+<thead>
+<tr>
+  <th>PROS</th>
+  <th>CONS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
 
