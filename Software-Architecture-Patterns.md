@@ -72,13 +72,38 @@ style s0 fill:#FFFFFF00, stroke:#FFFFFF00;
 </tbody>
 </table>
 
-
 ## N-Tier
-An N-Tier architecture divides an application into physical layers
+An N-Tier architecture divides an application into physical layers (different physical servers)
 ```mermaid
 flowchart LR
-   ib[Internet] --> lb[Load Balancer] --> vm[Virtual Machine] --> svr[HTTP Server] --> apif[Application] --> eb[Event Bus] --> cr[Crawler] --> db[Database]
+   ib[Internet] --> lb[Load Balancer] --> api[Application] --> eb[Event Bus] --> cr[Crawler] --> db[Database]
 ```
+<table>
+<thead>
+<tr>
+  <th>PROS</th>
+  <th>CONS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>High abstraction</td>
+  <td>Network is a point of failure</td>
+</tr>
+<tr>
+  <td>High isolation</td>
+  <td>Network may be slow</td>
+</tr>
+<tr>
+  <td>Structured communication</td>
+  <td>Coarse interfaces</td>
+</tr>
+<tr>
+  <td>Easy to scale out</td>
+  <td>Hard to debug</td>
+</tr>
+</tbody>
+</table>
 
 # Monolitic
 
@@ -92,6 +117,7 @@ The client–server model is a distributed system that partitions tasks between 
 flowchart LR
    a[Mobile] & b[PC] & c[Cloud] --> i((Transport)) --> s{{Server}}
 ```
+
 <table>
 <thead>
 <tr>
@@ -118,6 +144,7 @@ flowchart LR
 </tr>
 </tbody>
 </table>
+
 # Broker
 
 # Master-slave
