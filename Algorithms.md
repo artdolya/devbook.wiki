@@ -1,5 +1,9 @@
 # Time complexity
+![image](https://github.com/artdolya/devbook/assets/3635693/75435917-90dd-48da-89a9-5af97b023b2d)<br/>
+![image](https://github.com/artdolya/devbook/assets/3635693/2b4c19a4-3899-465d-92c6-f593121eb89a)
 
-![image](https://github.com/artdolya/devbook/assets/3635693/55efe9f1-1ffb-4ab0-ab6d-0d6e67587d0d)
-
-![image](https://github.com/artdolya/devbook/assets/3635693/afa57258-1f2d-4a4c-9114-e6a769434139)
+# Sorting Bubble
+while(unsorted) <br/>
+{<br/>
+![image](https://github.com/artdolya/devbook/assets/3635693/2c8c5941-3aef-4b4b-8b14-a5db4ecfd677)
+<br/>}
