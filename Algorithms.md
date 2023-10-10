@@ -1,6 +1,5 @@
 # Time complexity
-![image](https://github.com/artdolya/devbook/assets/3635693/75435917-90dd-48da-89a9-5af97b023b2d)<br/>
-![image](https://github.com/artdolya/devbook/assets/3635693/2b4c19a4-3899-465d-92c6-f593121eb89a)
+![image](https://www.bigocheatsheet.com/img/big-o-cheat-sheet-poster.png)
 
 # Sorting Bubble
 while(unsorted) <br/>
